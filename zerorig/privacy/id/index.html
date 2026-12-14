@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi ZeroRig</title>
+<meta name="description" content="Kebijakan privasi ZeroRig: tanpa akun, tanpa server, tanpa internet, suara tidak pernah direkam.">
+<link rel="alternate" hreflang="en" href="../">
+<link rel="alternate" hreflang="id" href="./">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#14170f;--mute:#5b6354;--accent:#4d6b00;--rule:#e2e6d8}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0e09;--fg:#eef2e4;--mute:#9aa38c;--accent:#b6e03a;--rule:#262a1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav,main,footer{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+nav{padding-top:1rem;display:flex;gap:1.25rem;flex-wrap:wrap;align-items:baseline;font-size:.95rem}
+a{color:var(--accent)}
+h1{font-size:1.8rem;line-height:1.2;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .4rem;padding-top:1rem;border-top:1px solid var(--rule)}
+ul{padding-left:1.2rem}li{margin:.35rem 0}
+code{font:.9em ui-monospace,Menlo,monospace}
+footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2rem}
+</style>
+</head>
+<body>
+<nav><strong>ZeroRig</strong> <a href="../../support/#id">Bantuan</a> <a href="../">English</a></nav>
+<main>
+<h1>Kebijakan Privasi ZeroRig</h1>
+<p>Terakhir diperbarui: 15 Desember 2026. Diterbitkan oleh I Putu Surya Diputra (SDMV), kontak hello@sdmv.my.id.</p>
+<h2>Ringkasnya</h2>
+<p>ZeroRig bekerja tanpa internet, tanpa sinyal seluler, dan tanpa akun. Kami tidak menjalankan server, dan apa pun yang Anda lakukan di aplikasi tidak dikirim kepada kami. Suara Anda tidak pernah direkam. Ponsel Anda berbicara langsung dengan ponsel pengendara lain di grup Anda.</p>
+<h2>Yang digunakan aplikasi, dan apa yang terjadi padanya</h2>
+<ul><li><strong>Suara Anda (mikrofon).</strong> Dikirim langsung, terenkripsi dengan kunci grup Anda, ke ponsel pengendara di grup Anda. Suara diputar di sana lalu dibuang. Suara tidak pernah direkam atau disimpan, baik di ponsel Anda, ponsel mereka, maupun di tempat lain.</li><li><strong>Lokasi Anda.</strong> Dipakai untuk menunjukkan jarak ke setiap pengendara. Posisi Anda dikirim, terenkripsi, ke pengendara di grup Anda selama aplikasi berjalan. Posisi tidak dikirim kepada kami atau kepada siapa pun di luar grup Anda.</li><li><strong>Nama pengendara.</strong> Anda yang memilihnya. Nama ditampilkan kepada pengendara di grup Anda dan disimpan di ponsel Anda.</li><li><strong>Bluetooth, jaringan lokal, Wi-Fi.</strong> Dipakai untuk menemukan dan berbicara dengan ponsel pengendara lain, menampilkan dan menyiarkan grup di sekitar (lihat di bawah), serta menyambung ke headset Bluetooth Anda. Tidak ada data yang dikirim ke internet.</li><li><strong>Kamera.</strong> Hanya dipakai untuk memindai kode QR grup. Tidak ada foto atau video yang diambil atau disimpan.</li><li><strong>Kode dan kunci grup.</strong> Kunci yang mengenkripsi suara grup Anda dibuat di ponsel yang membuat grup, dibawa oleh kode QR (atau diserahkan setelah seorang pengendara mengetuk ALLOW), dan disimpan di ponsel Anda sampai Anda mengetuk LEAVE.</li></ul>
+<h2>Grup di sekitar (siaran grup)</h2>
+<p>Agar teman dapat menemukan grup Anda tanpa kode QR, ZeroRig dapat menyiarkan grup lewat Bluetooth Low Energy.</p>
+<ul><li><strong>Kapan.</strong> Hanya selama pemimpin grup (atau anggota lain yang membukanya) membuka layar ADD RIDERS, paling lama 10 menit. Siaran berhenti saat layar itu ditutup. Anggota yang hanya berkendara di dalam grup tidak menyiarkan apa pun.</li><li><strong>Apa yang disiarkan.</strong> Nama grup, nama pengendara pemimpin (sesuai yang ia ketik), jumlah anggota grup, sebuah angka acak untuk membedakan grup (ride id), dan penanda bahwa grup menerima permintaan. <strong>Tidak pernah</strong> kunci grup, suara, lokasi, atau tiga kata kode.</li><li><strong>Kepada siapa.</strong> Kepada setiap ponsel dalam jangkauan Bluetooth (seberapa jauh tergantung ponsel dan penghalang, dan masih kami ukur), karena siaran radio tidak bisa memilih siapa yang mendengar. Ponsel ZeroRig menampilkannya di daftar JOIN GROUP selama layar itu terbuka; pemindai Bluetooth apa pun di dekat Anda juga dapat membacanya. Pilih nama grup dan nama pengendara yang Anda rela dibaca orang di sekitar.</li><li><strong>Bergabung.</strong> Pengendara yang mengetuk ASK TO JOIN mengirim nama pengendaranya dan sebuah kunci publik sekali pakai ke ponsel grup. Anggota grup melihat "ingin bergabung" lalu mengetuk ALLOW, ALLOW ALL, atau NOT NOW. Kunci grup baru sampai ke pendatang setelah ALLOW, terenkripsi sehingga hanya pendatang itu yang dapat membukanya. Memindai kode QR tidak memerlukan ALLOW, jadi tunjukkan hanya kepada orang yang Anda inginkan ikut.</li><li><strong>Daftar.</strong> Ponsel yang sedang menampilkan JOIN GROUP mendengarkan siaran ini dan menampilkannya. Setelah layar ditutup, tidak ada yang disimpan.</li><li><strong>Kami.</strong> Semua ini tidak lewat kami atau server mana pun, dan kami tidak dapat melihatnya. Pengembang tidak mengumpulkan satu pun darinya.</li></ul>
+<h2>Test ride dan log (beta)</h2>
+<p>Selama test ride, aplikasi menulis log di ponsel Anda: waktu, cara tautan antar ponsel bekerja, tombol yang Anda tekan (misalnya MARK), model ponsel dan versi OS, nama pengendara Anda, dan posisi GPS setiap detik. <strong>Log tidak pernah berisi suara.</strong> Saat seorang pengendara mengetuk SEND LOGS, setiap ponsel di grup mengirim lognya ke ponsel-ponsel grup, terenkripsi. Log hanya keluar dari grup bila seseorang membagikan berkasnya (misalnya lewat WhatsApp, AirDrop, atau email) kepada kami atau pihak lain; bila itu kepada kami, kami hanya memakainya untuk memahami dan memperbaiki cara kerja koneksi, dan tidak membagikannya. Untuk meminta penghapusan log yang Anda kirim kepada kami, tulis ke hello@sdmv.my.id.</p>
+<h2>Yang tidak kami lakukan</h2>
+<p>Tanpa akun, tanpa iklan, tanpa analitik, tanpa layanan pelaporan crash, tanpa pelacakan lintas aplikasi atau situs web, tanpa menjual atau membagikan data. Kami tidak memiliki server yang dapat menyimpan data Anda.</p>
+<h2>Data tetap di ponsel Anda</h2>
+<p>Semua yang disimpan aplikasi (nama pengendara, grup saat ini, log test ride) ada di ponsel Anda. LEAVE menghapus kunci grup. Menghapus aplikasi menghapus semuanya. Di Android, aplikasi tidak mencadangkan datanya ke cloud.</p>
+<h2>Anak-anak</h2>
+<p>ZeroRig dibuat untuk pengendara dan tidak ditujukan untuk anak-anak.</p>
+<h2>Perubahan</h2>
+<p>Jika kebijakan ini berubah, kami menerbitkan versi baru di alamat ini dan mengubah tanggal di atas.</p>
+<h2>Kontak</h2>
+<p>I Putu Surya Diputra (SDMV), hello@sdmv.my.id, https://sdmv.my.id/zerorig/support/.</p>
+</main>
+<footer>ZeroRig bekerja offline. Halaman ini tidak memuat skrip, font, atau pelacak.</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZeroRig privacy policy</title>
+<meta name="description" content="ZeroRig privacy policy: no account, no server, no internet, voice is never recorded.">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="id" href="id/">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#14170f;--mute:#5b6354;--accent:#4d6b00;--rule:#e2e6d8}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0e09;--fg:#eef2e4;--mute:#9aa38c;--accent:#b6e03a;--rule:#262a1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav,main,footer{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+nav{padding-top:1rem;display:flex;gap:1.25rem;flex-wrap:wrap;align-items:baseline;font-size:.95rem}
+a{color:var(--accent)}
+h1{font-size:1.8rem;line-height:1.2;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .4rem;padding-top:1rem;border-top:1px solid var(--rule)}
+ul{padding-left:1.2rem}li{margin:.35rem 0}
+code{font:.9em ui-monospace,Menlo,monospace}
+footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2rem}
+</style>
+</head>
+<body>
+<nav><strong>ZeroRig</strong> <a href="../support/">Support</a> <a href="id/">Bahasa Indonesia</a></nav>
+<main>
+<h1>ZeroRig privacy policy</h1>
+<p>Last updated: 15 December 2026. Published by I Putu Surya Diputra (SDMV), contact hello@sdmv.my.id.</p>
+<h2>The short version</h2>
+<p>ZeroRig works without internet, without cellular signal and without an account. We run no server, and nothing you do in the app is sent to us. Your voice is never recorded. Your phone talks directly to the other riders' phones in your group.</p>
+<h2>What the app uses, and what happens to it</h2>
+<ul><li><strong>Your voice (microphone).</strong> Sent live, encrypted with your group's key, to the phones of the riders in your group. It is played there and discarded. It is never recorded or stored, on your phone, on theirs or anywhere else.</li><li><strong>Your location.</strong> Used to show how far away each rider is. Your position is sent, encrypted, to the riders in your group while the app is running. It is not sent to us or to anyone outside your group.</li><li><strong>Your rider name.</strong> You choose it. It is shown to the riders in your group and kept on your phone.</li><li><strong>Bluetooth, local network, Wi-Fi.</strong> Used to find and talk to the other riders' phones, to list and announce nearby groups (see below) and to connect to your Bluetooth headset. No data goes to the internet.</li><li><strong>Camera.</strong> Used only to scan a group's QR code. No photo or video is taken or stored.</li><li><strong>Group code and key.</strong> The key that encrypts your group's voice is made on the phone that starts the group, travels in the QR code (or is handed over after a rider taps ALLOW) and is kept on your phone until you tap LEAVE.</li></ul>
+<h2>Nearby groups (the group beacon)</h2>
+<p>So that a friend can find your group without a QR code, ZeroRig can announce a group over Bluetooth Low Energy.</p>
+<ul><li><strong>When.</strong> Only while the leader (or another rider who opens it) has the ADD RIDERS screen open, and for 10 minutes at most. It stops when that screen is closed. A rider who is just riding in a group announces nothing.</li><li><strong>What is announced.</strong> The group's name, the leader's rider name (as the leader typed it), how many riders are in the group, a random number that tells groups apart (the ride id) and a flag that the group is accepting requests. <strong>Never</strong> the group's key, voice, location or code words.</li><li><strong>To whom.</strong> To every phone within Bluetooth reach (how far depends on the phones and what is in between, and is still being measured), because a radio announcement cannot choose who hears it. ZeroRig phones show it in their JOIN GROUP list while that screen is open; any Bluetooth scanner nearby could also read it. Choose a group name and rider name you are happy to have read by people close by.</li><li><strong>Joining.</strong> A rider who taps ASK TO JOIN sends the group's phones their rider name and a one-time public key. A rider already in the group sees "wants to join" and taps ALLOW, ALLOW ALL or NOT NOW. Only after ALLOW does the group's key reach the new rider, encrypted so that only that rider can open it. Scanning the QR code needs no ALLOW, so show it only to people you want in.</li><li><strong>Listing.</strong> A phone that is looking at JOIN GROUP listens for these announcements and shows them. It keeps nothing after you close the screen.</li><li><strong>Us.</strong> None of this goes through us or any server, and we cannot see it. The developer collects none of it.</li></ul>
+<h2>Test rides and logs (beta)</h2>
+<p>During a test ride the app writes a log on your phone: timings, how the links between phones behaved, buttons you pressed (for example MARK), your phone model and OS version, your rider name and your GPS position once a second. <strong>A log never contains voice.</strong> When a rider taps SEND LOGS, every phone in the group sends its log to the group's phones, encrypted. A log leaves the group only when someone shares the file (for example by WhatsApp, AirDrop or mail) with us or anyone else; in that case we use it only to understand and improve how the connection works, and we do not share it. To ask us to delete a log you sent us, write to hello@sdmv.my.id.</p>
+<h2>What we do not do</h2>
+<p>No account, no advertising, no analytics, no crash-reporting service, no tracking across apps or websites, no selling or sharing of data. We have no server that could hold your data.</p>
+<h2>Keeping it on your phone</h2>
+<p>Everything the app stores (rider name, the current group, test-ride logs) is on your phone. LEAVE removes the group's key. Deleting the app removes everything. The app does not back up its data to the cloud on Android.</p>
+<h2>Children</h2>
+<p>ZeroRig is made for riders and is not directed at children.</p>
+<h2>Changes</h2>
+<p>If this policy changes we publish the new version at this address and change the date above.</p>
+<h2>Contact</h2>
+<p>I Putu Surya Diputra (SDMV), hello@sdmv.my.id, https://sdmv.my.id/zerorig/support/.</p>
+</main>
+<footer>ZeroRig works offline. This page loads no scripts, fonts or trackers.</footer>
+</body>
+</html>
