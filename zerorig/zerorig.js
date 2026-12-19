@@ -56,3 +56,13 @@ document.querySelectorAll('.showcase').forEach((showcase) => {
         });
     });
 });
+
+// ---------- EN | ID (as the WayXAuto site; ?lang=id|en links work too) ----------
+document.querySelectorAll('.lang-switch [data-set]').forEach((b) => {
+    b.addEventListener('click', () => {
+        const l = b.getAttribute('data-set');
+        root.setAttribute('data-lang', l);
+        root.lang = l;
+        try { localStorage.setItem('lang', l); } catch (e) {}
+    });
+});

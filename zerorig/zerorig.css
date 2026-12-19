@@ -1005,3 +1005,27 @@ a { color: inherit; }
     color: var(--accent-ink);
     text-underline-offset: 3px;
 }
+
+/* Language: both texts are in the page; the inactive one is hidden (as the WayXAuto site) */
+html[data-lang="en"] [lang="id"], html[data-lang="id"] [lang="en"] { display: none !important; }
+.lang-switch {
+    display: flex;
+    padding: 3px;
+    border-radius: 999px;
+    box-shadow: inset 0 0 0 1px var(--line);
+}
+.lang-switch button {
+    width: 38px;
+    height: 28px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    font-family: inherit;
+    color: var(--ink-2);
+}
+html[data-lang="en"] .lang-switch [data-set="en"],
+html[data-lang="id"] .lang-switch [data-set="id"] { background: var(--ink); color: var(--bg); }

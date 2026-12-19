@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,6 +10,18 @@
     <link rel="canonical" href="https://sdmv.my.id/zerorig/">
     <link rel="icon" type="image/png" href="../assets/sdmv-icon-192.png">
     <link rel="apple-touch-icon" href="../assets/icon-zerorig.png">
+
+    <!-- Language before first paint: ?lang=id|en (shareable), else the last choice, else the browser's language (as WayXAuto) -->
+    <script>
+        (function () {
+            var l = null;
+            try { var q = new URLSearchParams(location.search).get('lang'); if (q === 'id' || q === 'en') { l = q; localStorage.setItem('lang', q); } } catch (e) {}
+            if (!l) try { l = localStorage.getItem('lang'); } catch (e) {}
+            if (l !== 'id' && l !== 'en') l = /^(id|in)\b/i.test(navigator.language || '') ? 'id' : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.lang = l;
+        })();
+    </script>
 
     <!-- Apply saved theme before first paint -->
     <script>
@@ -40,8 +52,12 @@
                 <div class="nav-links">
                     <a href="../#apps" class="nav-extra">Apps</a>
                     <a href="./" aria-current="page">ZeroRig</a>
-                    <a href="support/">Support</a>
-                    <a href="privacy/" class="nav-extra">Privacy</a>
+                    <a href="support/" lang="en">Support</a><a href="support/#id" lang="id">Bantuan</a>
+                    <a href="privacy/" class="nav-extra" lang="en">Privacy</a><a href="privacy/id/" class="nav-extra" lang="id">Privasi</a>
+                    <div class="lang-switch" role="group" aria-label="Language / Bahasa">
+                        <button type="button" data-set="en" aria-label="English">EN</button>
+                        <button type="button" data-set="id" aria-label="Bahasa Indonesia">ID</button>
+                    </div>
                     <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
                         <i class="fa-solid fa-moon" aria-hidden="true"></i>
                     </button>
@@ -57,14 +73,14 @@
             <div class="chapter-head">
                 <span class="app-icon icon-zerorig rise"><img src="../assets/icon-zerorig.png" alt="ZeroRig app icon" width="96" height="96"></span>
                 <p class="chapter-name rise" style="--i: 1;">ZeroRig</p>
-                <h1 class="rise" style="--i: 1;">Talk to your group. No signal needed.</h1>
-                <p class="rise" style="--i: 2;">ZeroRig turns the phones you already carry into a group intercom for your ride. No signal, no internet, no account and no server in between: the phones talk to each other directly.</p>
+                <h1 class="rise" style="--i: 1;"><span lang="en">Talk to your group. No signal needed.</span><span lang="id">Ngobrol bareng grup. Tanpa sinyal.</span></h1>
+                <p class="rise" style="--i: 2;"><span lang="en">ZeroRig turns the phones you already carry into a group intercom for your ride. No signal, no internet, no account and no server in between: the phones talk to each other directly.</span><span lang="id">ZeroRig bikin HP yang sudah kamu bawa jadi interkom grup buat riding bareng. Tanpa sinyal, tanpa internet, tanpa akun, dan tanpa server di tengah: HP saling terhubung langsung.</span></p>
                 <div class="btn-row rise" style="--i: 3;">
-                    <a href="#plans" class="btn btn-primary">Free, with optional upgrades</a>
-                    <a href="support/" class="btn btn-glass">Support</a>
+                    <a href="#plans" class="btn btn-primary"><span lang="en">Free, with optional upgrades</span><span lang="id">Gratis, upgrade opsional</span></a>
+                    <a href="support/" class="btn btn-glass" lang="en">Support</a><a href="support/#id" class="btn btn-glass" lang="id">Bantuan</a>
                 </div>
-                <span class="tile-badge rise" style="--i: 3;">In testing. Coming soon to the App Store and Google Play</span>
-                <p class="chapter-meta rise" style="--i: 4;">Android and iPhone in the same group. English and Bahasa Indonesia.</p>
+                <span class="tile-badge rise" style="--i: 3;"><span lang="en">In testing. Coming soon to the App Store and Google Play</span><span lang="id">Sedang dites. Segera hadir di App Store dan Google Play</span></span>
+                <p class="chapter-meta rise" style="--i: 4;"><span lang="en">Android and iPhone in the same group. English and Bahasa Indonesia.</span><span lang="id">Android dan iPhone dalam satu grup. Bahasa Indonesia dan English.</span></p>
             </div>
 
             <div class="split">
@@ -78,10 +94,10 @@
                         </div>
                     </div>
                     <div class="segmented glass" role="tablist" aria-label="ZeroRig screens">
-                        <button type="button" role="tab" aria-selected="true" aria-controls="zerorig-shot-0">Riding</button>
-                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-1" tabindex="-1">Join</button>
-                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-2" tabindex="-1">New group</button>
-                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-3" tabindex="-1">Group</button>
+                        <button type="button" role="tab" aria-selected="true" aria-controls="zerorig-shot-0"><span lang="en">Riding</span><span lang="id">Riding</span></button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-1" tabindex="-1"><span lang="en">Join</span><span lang="id">Gabung</span></button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-2" tabindex="-1"><span lang="en">New group</span><span lang="id">Grup baru</span></button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-3" tabindex="-1"><span lang="en">Group</span><span lang="id">Grup</span></button>
                     </div>
                 </figure>
 
@@ -90,43 +106,43 @@
                         <li>
                             <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
                             <div>
-                                <h3>A group in a minute</h3>
-                                <p>One rider taps NEW GROUP. Friends nearby find it in JOIN GROUP and ask to join, and the leader taps ALLOW. Or scan the group's QR code, or type its three code words.</p>
+                                <h3><span lang="en">A group in a minute</span><span lang="id">Grup jadi dalam semenit</span></h3>
+                                <p><span lang="en">One rider taps NEW GROUP. Friends nearby find it in JOIN GROUP and ask to join, and the leader taps ALLOW. Or scan the group's QR code, or type its three code words.</span><span lang="id">Satu rider ketuk GRUP BARU. Teman di sekitar menemukannya di GABUNG GRUP lalu minta gabung, dan leader ketuk IZINKAN. Atau scan kode QR grupnya, atau ketik tiga kata kodenya.</span></p>
                             </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-microphone" aria-hidden="true"></i>
                             <div>
-                                <h3>Just talk</h3>
-                                <p>Voice starts when you speak. The whole screen shows who is talking, in their colour. Hold-to-talk is there if you prefer it.</p>
+                                <h3><span lang="en">Just talk</span><span lang="id">Tinggal ngobrol</span></h3>
+                                <p><span lang="en">Voice starts when you speak. The whole screen shows who is talking, in their colour. Hold-to-talk is there if you prefer it.</span><span lang="id">Suara langsung terkirim begitu kamu bicara. Seluruh layar menunjukkan siapa yang sedang bicara, dengan warna dia. Mode tahan-untuk-bicara juga ada kalau kamu lebih suka.</span></p>
                             </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>
                             <div>
-                                <h3>Made for riding</h3>
-                                <p>Large MUTE and volume buttons, and one big tile to switch between speaker, headset and earpiece. Keeps running with the screen off.</p>
+                                <h3><span lang="en">Made for riding</span><span lang="id">Dibuat buat riding</span></h3>
+                                <p><span lang="en">Large MUTE and volume buttons, and one big tile to switch between speaker, headset and earpiece. Keeps running with the screen off.</span><span lang="id">Tombol MUTE dan volume yang besar, dan satu tile besar untuk pindah antara speaker, headset, dan earpiece. Tetap jalan walau layar mati.</span></p>
                             </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
                             <div>
-                                <h3>Android and iPhone together</h3>
-                                <p>Riders on Android and on iPhone talk in the same group, over the local Wi-Fi and Bluetooth links their phones have.</p>
+                                <h3><span lang="en">Android and iPhone together</span><span lang="id">Android dan iPhone bareng</span></h3>
+                                <p><span lang="en">Riders on Android and on iPhone talk in the same group, over the local Wi-Fi and Bluetooth links their phones have.</span><span lang="id">Rider pakai Android dan iPhone ngobrol di grup yang sama, lewat koneksi Wi-Fi lokal dan Bluetooth yang ada di HP mereka.</span></p>
                             </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i>
                             <div>
-                                <h3>Passed along the group</h3>
-                                <p>When another rider is in reach of both of you, your voice is passed along, so a rider out of direct reach can still be part of the group.</p>
+                                <h3><span lang="en">Passed along the group</span><span lang="id">Diteruskan lewat grup</span></h3>
+                                <p><span lang="en">When another rider is in reach of both of you, your voice is passed along, so a rider out of direct reach can still be part of the group.</span><span lang="id">Kalau ada rider lain yang terjangkau kalian berdua, suaramu diteruskan lewat dia, jadi rider yang di luar jangkauan langsung tetap bisa ikut ngobrol.</span></p>
                             </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-headphones" aria-hidden="true"></i>
                             <div>
-                                <h3>The headset you already have</h3>
-                                <p>Plays through the audio output your phone is using, including a Bluetooth headset connected to the phone.</p>
+                                <h3><span lang="en">The headset you already have</span><span lang="id">Pakai headset yang sudah kamu punya</span></h3>
+                                <p><span lang="en">Plays through the audio output your phone is using, including a Bluetooth headset connected to the phone.</span><span lang="id">Suara diputar lewat output audio yang sedang dipakai HP kamu, termasuk headset Bluetooth yang terhubung ke HP.</span></p>
                             </div>
                         </li>
                     </ul>
@@ -135,16 +151,16 @@
 
             <div class="facts glass">
                 <div>
-                    <h4>No signal needed</h4>
-                    <p>Rides work with no mobile signal and no internet. No account, no sign-in and no server.</p>
+                    <h4><span lang="en">No signal needed</span><span lang="id">Tanpa sinyal</span></h4>
+                    <p><span lang="en">Rides work with no mobile signal and no internet. No account, no sign-in and no server.</span><span lang="id">Riding tetap jalan tanpa sinyal seluler dan tanpa internet. Tanpa akun, tanpa login, tanpa server.</span></p>
                 </div>
                 <div>
-                    <h4>Private by design</h4>
-                    <p>Voice is encrypted with your group's key and is never saved. No ads, no analytics, no tracking.</p>
+                    <h4><span lang="en">Private by design</span><span lang="id">Privat dari awal</span></h4>
+                    <p><span lang="en">Voice is encrypted with your group's key and is never saved. No ads, no analytics, no tracking.</span><span lang="id">Suara dienkripsi dengan kunci grupmu dan tidak pernah disimpan. Tanpa iklan, tanpa analitik, tanpa pelacakan.</span></p>
                 </div>
                 <div>
-                    <h4>Set up before you ride</h4>
-                    <p>Start the group while parked. Once you ride, just talk and keep your eyes on the road.</p>
+                    <h4><span lang="en">Set up before you ride</span><span lang="id">Setup dulu sebelum jalan</span></h4>
+                    <p><span lang="en">Start the group while parked. Once you ride, just talk and keep your eyes on the road.</span><span lang="id">Bikin grupnya saat motor masih parkir. Begitu jalan, tinggal ngobrol dan tetap fokus ke jalan.</span></p>
                 </div>
             </div>
         </section>
@@ -152,8 +168,8 @@
         <!-- ================= Free and upgrades ================= -->
         <section id="plans" class="section container">
             <div class="section-head">
-                <h2>Free to ride. Upgrades if you want more.</h2>
-                <p>The intercom is free for good. Pro, Supporter and Founder are optional one-time purchases through the App Store or Google Play, with no subscription. Safety is never paid: relaying and switching links are free for everyone.</p>
+                <h2><span lang="en">Free to ride. Upgrades if you want more.</span><span lang="id">Gratis dipakai riding. Upgrade kalau mau lebih.</span></h2>
+                <p><span lang="en">The intercom is free for good. Pro, Supporter and Founder are optional one-time purchases through the App Store or Google Play, with no subscription. Safety is never paid: relaying and switching links are free for everyone.</span><span lang="id">Interkomnya gratis selamanya. Pro, Supporter, dan Founder adalah pembelian opsional sekali bayar lewat App Store atau Google Play, tanpa langganan. Keselamatan tidak pernah berbayar: relay dan perpindahan koneksi gratis buat semua.</span></p>
             </div>
 
             <div class="pair">
@@ -161,29 +177,29 @@
                     <div class="pair-top">
                         <span class="app-icon icon-zerorig"><img src="../assets/icon-zerorig.png" alt="" width="64" height="64"></span>
                         <div>
-                            <h3>Free</h3>
-                            <p>The whole intercom</p>
+                            <h3><span lang="en">Free</span><span lang="id">Gratis</span></h3>
+                            <p><span lang="en">The whole intercom</span><span lang="id">Interkom lengkap</span></p>
                         </div>
                     </div>
                     <ul class="features">
                         <li>
                             <i class="fa-solid fa-infinity" aria-hidden="true"></i>
-                            <div><h3>Unlimited rides</h3><p>No time limit and no ads.</p></div>
+                            <div><h3><span lang="en">Unlimited rides</span><span lang="id">Riding tanpa batas</span></h3><p><span lang="en">No time limit and no ads.</span><span lang="id">Tanpa batas waktu dan tanpa iklan.</span></p></div>
                         </li>
                         <li>
                             <i class="fa-solid fa-users" aria-hidden="true"></i>
-                            <div><h3>Groups of up to 6 riders</h3><p>Android and iPhone in the same group.</p></div>
+                            <div><h3><span lang="en">Groups of up to 6 riders</span><span lang="id">Grup sampai 6 rider</span></h3><p><span lang="en">Android and iPhone in the same group.</span><span lang="id">Android dan iPhone dalam satu grup.</span></p></div>
                         </li>
                         <li>
                             <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i>
-                            <div><h3>Relaying and automatic links</h3><p>Wi-Fi and Bluetooth chosen for you, and voice passed along the group.</p></div>
+                            <div><h3><span lang="en">Relaying and automatic links</span><span lang="id">Relay dan koneksi otomatis</span></h3><p><span lang="en">Wi-Fi and Bluetooth chosen for you, and voice passed along the group.</span><span lang="id">Wi-Fi dan Bluetooth dipilih otomatis, dan suara diteruskan lewat grup.</span></p></div>
                         </li>
                         <li>
                             <i class="fa-solid fa-headphones" aria-hidden="true"></i>
-                            <div><h3>Any headset</h3><p>Speaker, earpiece, wired or Bluetooth.</p></div>
+                            <div><h3><span lang="en">Any headset</span><span lang="id">Headset apa pun</span></h3><p><span lang="en">Speaker, earpiece, wired or Bluetooth.</span><span lang="id">Speaker, earpiece, kabel, atau Bluetooth.</span></p></div>
                         </li>
                     </ul>
-                    <span class="plan-tag">No ads, no account</span>
+                    <span class="plan-tag"><span lang="en">No ads, no account</span><span lang="id">Tanpa iklan, tanpa akun</span></span>
                 </article>
 
                 <article class="pair-card glass">
@@ -191,54 +207,59 @@
                         <span class="app-icon icon-zerorig"><img src="../assets/icon-zerorig.png" alt="" width="64" height="64"></span>
                         <div>
                             <h3>Pro, Supporter, Founder</h3>
-                            <p>One purchase, yours to keep</p>
+                            <p><span lang="en">One purchase, yours to keep</span><span lang="id">Sekali beli, punyamu selamanya</span></p>
                         </div>
                     </div>
                     <ul class="features">
                         <li>
                             <i class="fa-solid fa-users-line" aria-hidden="true"></i>
-                            <div><h3>Pro</h3><p>Groups of 7 to 15 riders when you start the group (riders who join need nothing), an electric-blue look, the PRO badge and the Pro app icon.</p></div>
+                            <div><h3>Pro</h3><p><span lang="en">Groups of 7 to 15 riders when you start the group (riders who join need nothing), an electric-blue look, the PRO badge and the Pro app icon.</span><span lang="id">Grup 7 sampai 15 rider kalau kamu yang bikin grupnya (yang gabung tidak perlu beli apa-apa), tampilan biru elektrik, lencana PRO, dan ikon aplikasi Pro.</span></p></div>
                         </li>
                         <li>
                             <i class="fa-solid fa-heart" aria-hidden="true"></i>
-                            <div><h3>Supporter</h3><p>Everything in Pro, plus a gold ring and badge the whole group sees, a gold look, extra app icons and early access to new versions.</p></div>
+                            <div><h3>Supporter</h3><p><span lang="en">Everything in Pro, plus a gold ring and badge the whole group sees, a gold look, extra app icons and early access to new versions.</span><span lang="id">Semua yang ada di Pro, plus cincin dan lencana emas yang dilihat seluruh grup, tampilan emas, ikon aplikasi tambahan, dan akses duluan ke versi baru.</span></p></div>
                         </li>
                         <li>
                             <i class="fa-solid fa-crown" aria-hidden="true"></i>
-                            <div><h3>Founder</h3><p>Everything in Supporter, plus the FOUNDER 2026 badge, a black-and-gold look, any colour set and, if you choose, your name in the credits. For a limited time only.</p></div>
+                            <div><h3>Founder</h3><p><span lang="en">Everything in Supporter, plus the FOUNDER 2026 badge, a black-and-gold look, any colour set and, if you choose, your name in the credits. For a limited time only.</span><span lang="id">Semua yang ada di Supporter, plus lencana FOUNDER 2026, tampilan hitam-emas, warna sesukamu, dan kalau kamu mau, namamu di kredit. Cuma dalam waktu terbatas.</span></p></div>
                         </li>
                     </ul>
-                    <span class="plan-tag">One-time purchase, no subscription</span>
+                    <span class="plan-tag"><span lang="en">One-time purchase, no subscription</span><span lang="id">Sekali bayar, tanpa langganan</span></span>
                 </article>
             </div>
 
-            <p class="note">Buying or restoring an upgrade uses the App Store or Google Play and an internet connection; their refund rules apply. Rides stay offline. ZeroRig has been tested with up to 6 riders so far; larger groups are new.</p>
+            <p class="note"><span lang="en">Buying or restoring an upgrade uses the App Store or Google Play and an internet connection; their refund rules apply. Rides stay offline. ZeroRig has been tested with up to 6 riders so far; larger groups are new.</span><span lang="id">Beli atau pulihkan upgrade butuh App Store atau Google Play dan koneksi internet; aturan refund mereka berlaku. Riding tetap offline. Sejauh ini ZeroRig baru dites dengan sampai 6 rider; grup yang lebih besar masih baru.</span></p>
         </section>
 
         <!-- ================= Help and legal ================= -->
         <section class="section container">
             <div class="support glass">
                 <div>
-                    <h2>An independent project by SDMV.</h2>
-                    <p>ZeroRig is made by SDMV and is not affiliated with any helmet or intercom maker, Apple or Google. Questions or problems? Write to <a href="mailto:hello@sdmv.my.id">hello@sdmv.my.id</a>.</p>
+                    <h2><span lang="en">An independent project by SDMV.</span><span lang="id">Proyek independen dari SDMV.</span></h2>
+                    <p lang="en">ZeroRig is made by SDMV and is not affiliated with any helmet or intercom maker, Apple or Google. Questions or problems? Write to <a href="mailto:hello@sdmv.my.id">hello@sdmv.my.id</a>.</p>
+                    <p lang="id">ZeroRig dibuat oleh SDMV dan tidak berafiliasi dengan produsen helm atau interkom mana pun, Apple, maupun Google. Ada pertanyaan atau masalah? Tulis ke <a href="mailto:hello@sdmv.my.id">hello@sdmv.my.id</a>.</p>
                 </div>
                 <div class="tip-options">
-                    <a class="tip" href="support/">
+                    <a class="tip" href="support/" lang="en">
                         <div><strong>Support</strong><span>Joining, audio and sending your logs</span></div>
                         <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                     </a>
-                    <a class="tip" href="privacy/">
+                    <a class="tip" href="support/#id" lang="id">
+                        <div><strong>Bantuan</strong><span>Gabung grup, suara, dan kirim log</span></div>
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="tip" href="privacy/" lang="en">
                         <div><strong>Privacy Policy</strong><span>What ZeroRig uses, and what never leaves your phone</span></div>
                         <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                     </a>
-                    <a class="tip" href="privacy/id/">
-                        <div><strong>Kebijakan Privasi</strong><span>Bahasa Indonesia</span></div>
+                    <a class="tip" href="privacy/id/" lang="id">
+                        <div><strong>Kebijakan Privasi</strong><span>Apa yang dipakai ZeroRig, dan apa yang tidak pernah keluar dari HP kamu</span></div>
                         <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
 
-            <p class="note">Connection quality depends on the phones, where they are and your surroundings. Set up your group before you ride and keep your eyes on the road.</p>
+            <p class="note"><span lang="en">Connection quality depends on the phones, where they are and your surroundings. Set up your group before you ride and keep your eyes on the road.</span><span lang="id">Kualitas koneksi tergantung HP, posisi HP, dan kondisi sekitar. Setup grup dulu sebelum jalan, dan tetap fokus ke jalan.</span></p>
         </section>
     </main>
 
@@ -247,14 +268,14 @@
             <div class="footer-top">
                 <a href="../" aria-label="SDMV home"><img src="../assets/sdmv-logo.png" alt="SDMV" width="89" height="26"></a>
                 <nav aria-label="Footer">
-                    <a href="../#apps">All SDMV apps</a>
-                    <a href="support/">Support</a>
-                    <a href="privacy/">Privacy Policy</a>
+                    <a href="../#apps"><span lang="en">All SDMV apps</span><span lang="id">Semua aplikasi SDMV</span></a>
+                    <a href="support/" lang="en">Support</a><a href="support/#id" lang="id">Bantuan</a>
+                    <a href="privacy/" lang="en">Privacy Policy</a><a href="privacy/id/" lang="id">Kebijakan Privasi</a>
                 </nav>
             </div>
             <div class="footer-legal">
-                <p>© 2026 SDMV. All rights reserved.</p>
-                <p>App Store, iPhone, Google Play and Android are trademarks of their respective owners.</p>
+                <p><span lang="en">© 2026 SDMV. All rights reserved.</span><span lang="id">© 2026 SDMV. Hak cipta dilindungi.</span></p>
+                <p><span lang="en">App Store, iPhone, Google Play and Android are trademarks of their respective owners.</span><span lang="id">App Store, iPhone, Google Play, dan Android adalah merek dagang milik pemiliknya masing-masing.</span></p>
             </div>
         </div>
     </footer>
