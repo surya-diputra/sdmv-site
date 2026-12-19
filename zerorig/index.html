@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroRig - Group intercom for riders, no signal needed | SDMV</title>
+    <meta name="description" content="ZeroRig turns the phones you already carry into a group intercom for your ride. No signal, no internet, no account: the phones talk to each other directly. Android and iPhone in the same group. Coming soon.">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F5F7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+    <link rel="canonical" href="https://sdmv.my.id/zerorig/">
+    <link rel="icon" type="image/png" href="../assets/sdmv-icon-192.png">
+    <link rel="apple-touch-icon" href="../assets/icon-zerorig.png">
+
+    <!-- Apply saved theme before first paint -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('sdmv-theme');
+                if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="zerorig.css">
+</head>
+<body>
+
+    <div class="ambient" aria-hidden="true"></div>
+
+    <header class="nav-wrap">
+        <div class="container">
+            <nav class="nav glass" aria-label="Main">
+                <a href="../" class="nav-logo" aria-label="SDMV home">
+                    <img src="../assets/sdmv-logo.png" alt="SDMV" width="103" height="30">
+                </a>
+                <div class="nav-links">
+                    <a href="../#apps" class="nav-extra">Apps</a>
+                    <a href="./" aria-current="page">ZeroRig</a>
+                    <a href="support/">Support</a>
+                    <a href="privacy/" class="nav-extra">Privacy</a>
+                    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+                        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ================= Intro ================= -->
+        <section class="chapter page-top container">
+            <div class="chapter-head">
+                <span class="app-icon icon-zerorig rise"><img src="../assets/icon-zerorig.png" alt="ZeroRig app icon" width="96" height="96"></span>
+                <p class="chapter-name rise" style="--i: 1;">ZeroRig</p>
+                <h1 class="rise" style="--i: 1;">Talk to your group. No signal needed.</h1>
+                <p class="rise" style="--i: 2;">ZeroRig turns the phones you already carry into a group intercom for your ride. No signal, no internet, no account and no server in between: the phones talk to each other directly.</p>
+                <div class="btn-row rise" style="--i: 3;">
+                    <a href="#plans" class="btn btn-primary">Free, with optional upgrades</a>
+                    <a href="support/" class="btn btn-glass">Support</a>
+                </div>
+                <span class="tile-badge rise" style="--i: 3;">In testing. Coming soon to the App Store and Google Play</span>
+                <p class="chapter-meta rise" style="--i: 4;">Android and iPhone in the same group. English and Bahasa Indonesia.</p>
+            </div>
+
+            <div class="split">
+                <figure class="showcase">
+                    <div class="phone glass">
+                        <div class="screen" style="--screen-ratio: 720 / 1564;">
+                            <img class="shot is-active" id="zerorig-shot-0" src="../assets/zerorig-talking.jpg" width="720" height="1564" alt="ZeroRig riding screen: the talking rider's name fills the screen, with the speaker tile, MUTE, GROUP and volume buttons">
+                            <img class="shot" id="zerorig-shot-1" src="../assets/zerorig-nearby.jpg" width="720" height="1564" loading="lazy" alt="Groups near you: nearby groups with their leader, rider count and how close they are, each with an Ask to join button">
+                            <img class="shot" id="zerorig-shot-2" src="../assets/zerorig-new-group.jpg" width="720" height="1564" loading="lazy" alt="A new group with its QR code and code words, and the riders joining one by one">
+                            <img class="shot" id="zerorig-shot-3" src="../assets/zerorig-group.jpg" width="720" height="1564" loading="lazy" alt="All five riders connected, each shown as a coloured dot, in the Supporter gold look">
+                        </div>
+                    </div>
+                    <div class="segmented glass" role="tablist" aria-label="ZeroRig screens">
+                        <button type="button" role="tab" aria-selected="true" aria-controls="zerorig-shot-0">Riding</button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-1" tabindex="-1">Join</button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-2" tabindex="-1">New group</button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="zerorig-shot-3" tabindex="-1">Group</button>
+                    </div>
+                </figure>
+
+                <div class="panel glass">
+                    <ul class="features">
+                        <li>
+                            <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+                            <div>
+                                <h3>A group in a minute</h3>
+                                <p>One rider taps NEW GROUP. Friends nearby find it in JOIN GROUP and ask to join, and the leader taps ALLOW. Or scan the group's QR code, or type its three code words.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+                            <div>
+                                <h3>Just talk</h3>
+                                <p>Voice starts when you speak. The whole screen shows who is talking, in their colour. Hold-to-talk is there if you prefer it.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>
+                            <div>
+                                <h3>Made for riding</h3>
+                                <p>Large MUTE and volume buttons, and one big tile to switch between speaker, headset and earpiece. Keeps running with the screen off.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+                            <div>
+                                <h3>Android and iPhone together</h3>
+                                <p>Riders on Android and on iPhone talk in the same group, over the local Wi-Fi and Bluetooth links their phones have.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i>
+                            <div>
+                                <h3>Passed along the group</h3>
+                                <p>When another rider is in reach of both of you, your voice is passed along, so a rider out of direct reach can still be part of the group.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+                            <div>
+                                <h3>The headset you already have</h3>
+                                <p>Plays through the audio output your phone is using, including a Bluetooth headset connected to the phone.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="facts glass">
+                <div>
+                    <h4>No signal needed</h4>
+                    <p>Rides work with no mobile signal and no internet. No account, no sign-in and no server.</p>
+                </div>
+                <div>
+                    <h4>Private by design</h4>
+                    <p>Voice is encrypted with your group's key and is never saved. No ads, no analytics, no tracking.</p>
+                </div>
+                <div>
+                    <h4>Set up before you ride</h4>
+                    <p>Start the group while parked. Once you ride, just talk and keep your eyes on the road.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= Free and upgrades ================= -->
+        <section id="plans" class="section container">
+            <div class="section-head">
+                <h2>Free to ride. Upgrades if you want more.</h2>
+                <p>The intercom is free for good. Pro, Supporter and Founder are optional one-time purchases through the App Store or Google Play, with no subscription. Safety is never paid: relaying and switching links are free for everyone.</p>
+            </div>
+
+            <div class="pair">
+                <article class="pair-card glass">
+                    <div class="pair-top">
+                        <span class="app-icon icon-zerorig"><img src="../assets/icon-zerorig.png" alt="" width="64" height="64"></span>
+                        <div>
+                            <h3>Free</h3>
+                            <p>The whole intercom</p>
+                        </div>
+                    </div>
+                    <ul class="features">
+                        <li>
+                            <i class="fa-solid fa-infinity" aria-hidden="true"></i>
+                            <div><h3>Unlimited rides</h3><p>No time limit and no ads.</p></div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-users" aria-hidden="true"></i>
+                            <div><h3>Groups of up to 6 riders</h3><p>Android and iPhone in the same group.</p></div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i>
+                            <div><h3>Relaying and automatic links</h3><p>Wi-Fi and Bluetooth chosen for you, and voice passed along the group.</p></div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+                            <div><h3>Any headset</h3><p>Speaker, earpiece, wired or Bluetooth.</p></div>
+                        </li>
+                    </ul>
+                    <span class="plan-tag">No ads, no account</span>
+                </article>
+
+                <article class="pair-card glass">
+                    <div class="pair-top">
+                        <span class="app-icon icon-zerorig"><img src="../assets/icon-zerorig.png" alt="" width="64" height="64"></span>
+                        <div>
+                            <h3>Pro, Supporter, Founder</h3>
+                            <p>One purchase, yours to keep</p>
+                        </div>
+                    </div>
+                    <ul class="features">
+                        <li>
+                            <i class="fa-solid fa-users-line" aria-hidden="true"></i>
+                            <div><h3>Pro</h3><p>Groups of 7 to 15 riders when you start the group (riders who join need nothing), an electric-blue look, the PRO badge and the Pro app icon.</p></div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                            <div><h3>Supporter</h3><p>Everything in Pro, plus a gold ring and badge the whole group sees, a gold look, extra app icons and early access to new versions.</p></div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-crown" aria-hidden="true"></i>
+                            <div><h3>Founder</h3><p>Everything in Supporter, plus the FOUNDER 2026 badge, a black-and-gold look, any colour set and, if you choose, your name in the credits. For a limited time only.</p></div>
+                        </li>
+                    </ul>
+                    <span class="plan-tag">One-time purchase, no subscription</span>
+                </article>
+            </div>
+
+            <p class="note">Buying or restoring an upgrade uses the App Store or Google Play and an internet connection; their refund rules apply. Rides stay offline. ZeroRig has been tested with up to 6 riders so far; larger groups are new.</p>
+        </section>
+
+        <!-- ================= Help and legal ================= -->
+        <section class="section container">
+            <div class="support glass">
+                <div>
+                    <h2>An independent project by SDMV.</h2>
+                    <p>ZeroRig is made by SDMV and is not affiliated with any helmet or intercom maker, Apple or Google. Questions or problems? Write to <a href="mailto:hello@sdmv.my.id">hello@sdmv.my.id</a>.</p>
+                </div>
+                <div class="tip-options">
+                    <a class="tip" href="support/">
+                        <div><strong>Support</strong><span>Joining, audio and sending your logs</span></div>
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="tip" href="privacy/">
+                        <div><strong>Privacy Policy</strong><span>What ZeroRig uses, and what never leaves your phone</span></div>
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="tip" href="privacy/id/">
+                        <div><strong>Kebijakan Privasi</strong><span>Bahasa Indonesia</span></div>
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <p class="note">Connection quality depends on the phones, where they are and your surroundings. Set up your group before you ride and keep your eyes on the road.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="../" aria-label="SDMV home"><img src="../assets/sdmv-logo.png" alt="SDMV" width="89" height="26"></a>
+                <nav aria-label="Footer">
+                    <a href="../#apps">All SDMV apps</a>
+                    <a href="support/">Support</a>
+                    <a href="privacy/">Privacy Policy</a>
+                </nav>
+            </div>
+            <div class="footer-legal">
+                <p>© 2026 SDMV. All rights reserved.</p>
+                <p>App Store, iPhone, Google Play and Android are trademarks of their respective owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="zerorig.js"></script>
+</body>
+</html>
