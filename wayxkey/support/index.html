@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WayXKey Support | SDMV</title>
+    <meta name="description" content="Help with WayXKey: finding your bike, the power button, using a watch and reporting a problem. Contact hello@sdmv.my.id.">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F5F7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+    <link rel="canonical" href="https://sdmv.my.id/wayxkey/support/">
+    <link rel="icon" type="image/png" href="../../assets/sdmv-icon-192.png">
+    <link rel="apple-touch-icon" href="../../assets/icon-wayxkey.png">
+
+    <!-- Apply saved theme before first paint -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('sdmv-theme');
+                if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../wayxcast/wayxcast.css">
+</head>
+<body>
+
+    <!-- Faint ember and shade so the glass has something to refract -->
+    <div class="ambient" aria-hidden="true"></div>
+
+    <header class="nav-wrap">
+        <div class="container">
+            <nav class="nav glass" aria-label="Main">
+                <a href="../../" class="nav-logo" aria-label="SDMV home">
+                    <img src="../../assets/sdmv-logo.png" alt="SDMV" width="103" height="30">
+                </a>
+                <div class="nav-links">
+                    <a href="../../#apps" class="nav-extra">Apps</a>
+                    <a href="../support/">WayXKey</a>
+                    <a href="./" aria-current="page">Support</a>
+                    <a href="../privacy/" class="nav-extra">Privacy</a>
+                    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+                        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <section class="chapter page-top container">
+            <div class="chapter-head">
+                <span class="app-icon icon-wayxcast"><img src="../../assets/icon-wayxkey.png" alt="" width="96" height="96"></span>
+                <p class="chapter-name">WayXKey Support</p>
+                <h1>How can we help?</h1>
+                <p>Answers to the common questions are below. If something still isn't working, email us and we'll get back to you.</p>
+                <div class="btn-row">
+                    <a href="mailto:hello@sdmv.my.id?subject=WayXKey%20support" class="btn btn-primary">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        hello@sdmv.my.id
+                    </a>
+                </div>
+                <p class="chapter-meta">Tell us your phone and watch model and the app version.</p>
+            </div>
+
+            <div class="panel glass faq"><details open><summary><i class="fa-solid fa-key" aria-hidden="true"></i><span>What do I need to use WayXKey?</span><i class="fa-solid fa-chevron-right chev" aria-hidden="true"></i></summary><div class="answer"><p>A compatible OMOWAY motorcycle, an OMOWAY account, and a bike key shared with that account. WayXKey is independent and not made by OMOWAY.</p></div></details>
+<details><summary><i class="fa-brands fa-bluetooth-b" aria-hidden="true"></i><span>The app can't find my bike</span><i class="fa-solid fa-chevron-right chev" aria-hidden="true"></i></summary><div class="answer"><p>Stand next to the parked bike with Bluetooth on. The bike accepts one Bluetooth connection at a time, so close other key apps, and disconnect another phone or watch that is using the bike.</p></div></details>
+<details><summary><i class="fa-solid fa-power-off" aria-hidden="true"></i><span>The power button is refused</span><i class="fa-solid fa-chevron-right chev" aria-hidden="true"></i></summary><div class="answer"><p>The bike must be parked. Wait a moment for the app to check the bike again, then press once. WayXKey never repeats a power action by itself.</p></div></details>
+<details><summary><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>How do I use my watch?</span><i class="fa-solid fa-chevron-right chev" aria-hidden="true"></i></summary><div class="answer"><p>Open the watch section on your phone, trust the watch, then press Send. The watch then connects to the bike by itself. Only one device can hold the bike at a time.</p></div></details>
+<details><summary><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i><span>What happens when I sign out?</span><i class="fa-solid fa-chevron-right chev" aria-hidden="true"></i></summary><div class="answer"><p>The account session ends. Your bike key stays on the phone, so Bluetooth power can still work. The privacy policy explains how to remove your data.</p></div></details>
+<details><summary><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Reporting a problem</span><i class="fa-solid fa-chevron-right chev" aria-hidden="true"></i></summary><div class="answer"><p>Email <a href="mailto:hello@sdmv.my.id">hello@sdmv.my.id</a> with your phone and watch model, the app version and what you saw. Please don't send passwords, your bike's VIN or pictures of QR codes.</p></div></details></div>
+<aside class="safety glass" aria-labelledby="safety-title">
+                <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                <div>
+                    <h2 id="safety-title">Set up while parked</h2>
+                    <p>Use WayXKey only while parked, and never touch your phone while riding. Always keep your regular way to start and lock your motorcycle with you.</p>
+                </div>
+            </aside>
+
+            <p class="note">WayXKey is an independent app by SDMV, not made or endorsed by OMOWAY. Read the <a href="../privacy/">Privacy Policy</a>.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="../../" aria-label="SDMV home"><img src="../../assets/sdmv-logo.png" alt="SDMV" width="89" height="26"></a>
+                <nav aria-label="Footer">
+                    <a href="../../#apps">All SDMV apps</a>
+                    <a href="../support/">WayXKey</a>
+                    <a href="../privacy/">Privacy Policy</a>
+                </nav>
+            </div>
+            <div class="footer-legal">
+                <p>© 2026 SDMV. All rights reserved.</p>
+                <p>OMOWAY, App Store, iPhone, Google Play and Android are trademarks of their respective owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../wayxcast/wayxcast.js"></script>
+</body>
+</html>
