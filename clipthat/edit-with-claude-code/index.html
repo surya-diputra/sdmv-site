@@ -68,7 +68,7 @@
                     <div class="answer">
                         <ol>
                             <li>In ClipThat Studio, open <strong>Settings › Connectors</strong> (⌘,) and turn on <strong>Allow agents to edit</strong>. It's off until you do. (On a free Mac, enter your Pro key first: it comes from the phone's Settings › ClipThat Studio Pro › Get your Mac key.)</li>
-                            <li><strong>Claude Code:</strong> press <strong>Copy</strong> next to Claude Code and run the line in Terminal. It looks like<br><code>claude mcp remove -s user clipthat 2&gt;/dev/null; claude mcp add -s user clipthat -- "/Applications/ClipThat Studio.app/Contents/Helpers/clipthat-mcp"</code><br>It works in every Claude Code project, and running it again replaces an old entry. No <code>claude</code> command in Terminal? Paste the line into Claude Code and ask it to run it.</li>
+                            <li><strong>Claude Code:</strong> press <strong>Copy</strong> next to Claude Code and run the line in Terminal. It looks like<br><code>claude mcp remove -s local clipthat 2&gt;/dev/null; claude mcp remove -s user clipthat 2&gt;/dev/null; claude mcp add -s user clipthat -- "/Applications/ClipThat Studio.app/Contents/Helpers/clipthat-mcp"</code><br>It works in every Claude Code project, and running it again replaces an old entry. If one project still uses the old entry, run it in that project's folder. No <code>claude</code> command in Terminal? Paste the line into Claude Code and ask it to run it.</li>
                             <li><strong>Codex, Antigravity, Claude Desktop and others:</strong> press <strong>Copy</strong> on their row and add it to the app's MCP servers.</li>
                             <li>Start your agent (or, in Claude Code, type <code>/mcp</code> and reconnect <strong>clipthat</strong>) and ask it to edit. The first time, ClipThat Studio asks <em>“Claude Code wants to edit your projects.”</em> Click <strong>Allow</strong>. It remembers your click; change it in Settings › Connectors › Agents with <strong>Ask again</strong>.</li>
                         </ol>
@@ -81,7 +81,7 @@
                         <ol>
                             <li>The phone and the computer must be on the same Wi-Fi, one you trust, like your home's.</li>
                             <li>In ClipThat Studio on the phone: <strong>Settings › AI › Connect to a computer</strong>, turn on <strong>Allow a computer to edit</strong>. Keep the app on screen: it stays awake while this is on.</li>
-                            <li>Send the <strong>Claude Code</strong> line to your computer (Copy reaches a Mac on the same Apple ID; or <strong>Share…</strong> it to yourself) and run it in Terminal. Running it again replaces an old address.</li>
+                            <li>Send the <strong>Claude Code</strong> line to your computer (Copy reaches a Mac on the same Apple ID; or <strong>Share…</strong> it to yourself) and run it in Terminal. Running it again replaces an old address. If one project still uses the old address, run it in that project's folder.</li>
                             <li>On the phone, open the project you want to edit.</li>
                             <li>In Claude Code, start a session, or type <code>/mcp</code> and reconnect <strong>clipthat-phone</strong>. The first time, the phone asks <em>“Claude Code wants to edit your project.”</em> Tap <strong>Allow</strong>.</li>
                         </ol>
@@ -135,6 +135,7 @@
                     <div class="answer">
                         <ul>
                             <li><strong>Claude Code doesn't list ClipThat:</strong> run the Claude Code line again (it's for every project now), then start a new session or type <code>/mcp</code>.</li>
+                            <li><strong>It works in one project but not another:</strong> that project's folder has an older entry of its own. In Terminal, go to that folder, run the Claude Code line again, then start a new session there.</li>
                             <li><strong>“Connectors are off”:</strong> turn on Allow agents to edit in Settings › Connectors (it needs Pro on the Mac).</li>
                             <li><strong>Phone: “failed to connect” or “connection refused”:</strong> open ClipThat Studio on the phone, turn on Connect to a computer again, keep it on screen, then <code>/mcp</code> › reconnect in Claude Code. If the page says the address changed, run its Claude Code line again.</li>
                             <li><strong>“Waiting for the person to tap Allow”:</strong> answer the question in ClipThat Studio, then ask the agent to try again.</li>
