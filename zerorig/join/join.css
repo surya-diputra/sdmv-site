@@ -1,0 +1,41 @@
+/* ZeroRig group invite page: picture 3 of docs/looks/zr-invite. No outside files, no fonts to load. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #141612;
+  color: #fff;
+  font: 1rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.page { max-width: 28rem; margin: 0 auto; padding: .75rem min(1rem, 4vw) 2rem; }
+.lang { display: flex; justify-content: flex-end; gap: .5rem; margin-bottom: 1rem; }
+.lang button {
+  min-width: 2.75rem; min-height: 2.75rem; padding: 0 .75rem;
+  border: 1.5px solid #4a4e42; border-radius: 1.4rem; background: transparent; color: #d5d8cf;
+  font: inherit; font-weight: 800; letter-spacing: .04em; cursor: pointer;
+}
+.lang button[aria-pressed="true"] { background: #f7c948; border-color: #f7c948; color: #1a2600; }
+.lang button:focus-visible, .go:focus-visible, .stores a:focus-visible, .help summary:focus-visible { outline: 3px solid #f7c948; outline-offset: 2px; }
+.card { background: #f4f4f2; color: #1a2600; border-radius: 1.25rem; padding: 1.25rem min(1rem, 4vw); text-align: center; }
+.brand { margin: 0 0 .25rem; font-size: .8rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #6b5a14; }
+h1 { margin: .5rem 0 .25rem; font-size: 1.5rem; line-height: 1.2; font-weight: 800; overflow-wrap: anywhere; word-break: break-word; }
+.sub { margin: 0 0 1rem; color: #555; overflow-wrap: anywhere; }
+.go {
+  display: flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .5rem .4rem; margin: 0 0 1rem;
+  border-radius: 1.75rem; background: #f7c948; color: #1a2600; text-decoration: none;
+  font-weight: 800; letter-spacing: .02em; text-align: center; overflow-wrap: anywhere;
+}
+.go[hidden], .help[hidden] { display: none; }
+.stores { margin: 0 0 .5rem; color: #555; font-size: .95rem; }
+.stores a { color: #1a2600; font-weight: 800; text-underline-offset: .15em; display: inline-block; padding: .35rem .1rem; }
+.help { margin-top: .75rem; text-align: left; color: #333; font-size: .95rem; border-top: 1px solid #d9dad4; padding-top: .75rem; }
+.help summary { cursor: pointer; font-weight: 800; min-height: 2.5rem; padding: .35rem 0; }
+.help summary { list-style: none; }
+.help summary::-webkit-details-marker { display: none; }
+.help summary::after { content: " \25BE"; color: #6b5a14; }
+.help[open] summary::after { content: " \25B4"; }
+.help ol { margin: .5rem 0 0; padding-left: 1.4rem; }
+.help li { margin: .35rem 0; overflow-wrap: anywhere; }
+.noscript { max-width: 28rem; margin: 0 auto; padding: 0 1rem 2rem; color: #d5d8cf; }
+@media (prefers-reduced-motion: no-preference) { .go { transition: filter .15s; } .go:hover { filter: brightness(.95); } }

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<title>ZeroRig</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="join.css" referrerpolicy="no-referrer">
+</head>
+<body>
+<main class="page">
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="id" aria-pressed="false">ID</button>
+  </div>
+
+  <section class="card" id="card" aria-live="polite">
+    <p class="brand">ZeroRig</p>
+    <h1 id="title"></h1>
+    <p class="sub" id="sub"></p>
+    <a class="go" id="open" href="#" hidden></a>
+    <p class="stores" id="stores"></p>
+    <details class="help" id="help" hidden>
+      <summary id="help-title"></summary>
+      <ol id="help-steps"></ol>
+    </details>
+  </section>
+</main>
+<noscript>
+  <p class="noscript">This page needs JavaScript to read the invite. Copy the whole message you were sent, open ZeroRig, tap JOIN GROUP, then PASTE INVITE.</p>
+</noscript>
+<script src="join.js" referrerpolicy="no-referrer"></script>
+</body>
+</html>
